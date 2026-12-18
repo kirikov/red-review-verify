@@ -1,0 +1,293 @@
+{
+ "schema": "red-review/reference@1",
+ "note": "Every released Red Review deployment: the dstack app-compose hash (sha256 of the app-compose document whose docker_compose_file is releases/<tag>/docker-compose.market.yml) and the OS measurements of the dstack image it runs on. verify-bundle.py fails a bundle whose quote shows anything else.",
+ "releases": [
+  {
+   "tag": "v60",
+   "date": "2026-11-12",
+   "compose_hash": "c9cdf274a62a515439b92fdc793219ed0b79a5ab97a5415dc5b76b2ca4270251",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v59",
+   "date": "2026-11-12",
+   "compose_hash": "316e350077ce79d2a688e3840e81e193c3656a6df5b6527dd81118ff373bb3ec",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v58",
+   "date": "2026-11-12",
+   "compose_hash": "bcbc94c07ded41765480f7fa69c9dff62f3d5315df88f22a8e9db13022ac79a7",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v57",
+   "date": "2026-11-12",
+   "compose_hash": "0e3c52f4e46813ec9c32d40dc1c70c944a4fc4d6a878d679bb05e2371d7ed95b",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v56",
+   "date": "2026-11-12",
+   "compose_hash": "c7ca0887136a9c898a9b71040d917106c9303a24f536f6e45804afb25ffa28fe",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v55",
+   "date": "2026-11-12",
+   "compose_hash": "6389d5f5c29431bd0d790e6908a9952af0f96e462f6624b52824d1a00085807c",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v54",
+   "date": "2026-11-12",
+   "compose_hash": "ea80203c2286dc1e05c329c6856294762927cec0c2414fef21e083a211dccf77",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v53",
+   "date": "2026-11-12",
+   "compose_hash": "2d463b6e586366d16c1b6009490ce83216e76b477d133a820cbc5f268a9b7bde",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v52",
+   "date": "2026-11-12",
+   "compose_hash": "1a8ed9eb0bd5286f05064579fa87f13eb60d617fbbf899be78ddc1fcb97bcac5",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v51",
+   "date": "2026-11-12",
+   "compose_hash": "0417a57d181ec17b4558b86466844ad5494eda63e8e95271862bf3e551baac52",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v49",
+   "date": "2026-11-12",
+   "compose_hash": "f1046fa1ff4aac72ecc49b506ea5ad17b7abdfa7dba042fb9bc8e045c345ef68",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v48",
+   "date": "2026-11-12",
+   "compose_hash": "2e10c44c6999a80a2eb1343ff24866d83519490fb7d671e466fde9f7c83cddaa",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v47",
+   "date": "2026-11-12",
+   "compose_hash": "be5e4a4eaf6e275c90af672d314ed8405be8501d30b8e30152d00953a1a9a2c9",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
+   "tag": "v33",
+   "date": "2026-11-11",
+   "compose_hash": "19577e5b12c04f79cee70bb65fff8eb7a90eab96fb8f8d78429e83e6a6dc2e47",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "027b610ab0555482f8a3868524093bdf3cdbe2539f81dfeeb886864654cb2fe3422f7fc36d4bab6fa46683aad11d1ba7",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ],
+   "runner_image": "ghcr.io/kirikov/red-review-runner@sha256:2a3558ad97a0d947297d89a44e4b35a7090e4623c6166d8193ca1828b04b23e5",
+   "app_id": "791cf8c6bbb827432d1a181acbe76c838945dc39"
+  },
+  {
+   "tag": "v32",
+   "date": "2026-11-11",
+   "compose_hash": "cd5a9e50568f079cbc1d25417f983b0bb949712f9dc988006cc096399baf4389",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "027b610ab0555482f8a3868524093bdf3cdbe2539f81dfeeb886864654cb2fe3422f7fc36d4bab6fa46683aad11d1ba7",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ],
+   "runner_image": "ghcr.io/kirikov/red-review-runner@sha256:5881633b28add1183819097473f42e5d6a3c6aea537f6ac5ab75cdc2d13a0e7b",
+   "app_id": "791cf8c6bbb827432d1a181acbe76c838945dc39"
+  },
+  {
+   "tag": "v31",
+   "date": "2026-11-05",
+   "compose_hash": "6b16b5028388e8d08d7dbb05a7e63dc3705a05db54b2c609a5fd1b8146dd1e66",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "027b610ab0555482f8a3868524093bdf3cdbe2539f81dfeeb886864654cb2fe3422f7fc36d4bab6fa46683aad11d1ba7",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "features": [
+    "out-provenance"
+   ],
+   "runner_image": "ghcr.io/kirikov/red-review-runner@sha256:5e35d732114ec26ff4fa5cafcbe8d11266fe4dfb148c25d95ec918828349e83f",
+   "app_id": "791cf8c6bbb827432d1a181acbe76c838945dc39"
+  },
+  {
+   "tag": "v30",
+   "date": "2026-11-05",
+   "compose_hash": "532adfe2be85b0f4454f630a333835685acb1f89501cd3622df44401277c15ca",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "027b610ab0555482f8a3868524093bdf3cdbe2539f81dfeeb886864654cb2fe3422f7fc36d4bab6fa46683aad11d1ba7",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "runner_image": "ghcr.io/kirikov/red-review-runner@sha256:22692bc0a21ab430ef0e18d7dd2bb45f4732b64d2c0b82784348d617f60f2add",
+   "app_id": "791cf8c6bbb827432d1a181acbe76c838945dc39"
+  },
+  {
+   "tag": "v29",
+   "date": "2026-11-04",
+   "app_id": "791cf8c6bbb827432d1a181acbe76c838945dc39",
+   "compose_hash": "8b27dc275f3be4aa67ff475e8f108aef311698ac803aaede71d60ff1ea8c0784",
+   "runner_image": "ghcr.io/kirikov/red-review-runner@sha256:2d7dc0afe8fab8194aae80ad6e4f5ba0476d845cb1e100d68ea82757a6218158",
+   "dstack": {
+    "node": "v0.6.0",
+    "os": "0.5.12",
+    "os_image_hash": "8db40cb23008d6213668b5816702d100b37b859a8a5bfd18d938ae3a1b3715bd"
+   },
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "027b610ab0555482f8a3868524093bdf3cdbe2539f81dfeeb886864654cb2fe3422f7fc36d4bab6fa46683aad11d1ba7",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   }
+  },
+  {
+   "tag": "v22",
+   "date": "2026-11-04",
+   "app_id": "791cf8c6bbb827432d1a181acbe76c838945dc39",
+   "compose_hash": "6a52bccfaa2de8e649b8ae319d3b5770be9f6c64d4481be16cee433eb4c9d7ad",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "027b610ab0555482f8a3868524093bdf3cdbe2539f81dfeeb886864654cb2fe3422f7fc36d4bab6fa46683aad11d1ba7",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "historical": "compose hash taken from bundles delivered on this release; the compose text is in the red-review-agent history, not archived here"
+  },
+  {
+   "tag": "v16",
+   "date": "2026-11-04",
+   "app_id": "791cf8c6bbb827432d1a181acbe76c838945dc39",
+   "compose_hash": "dd1a11ad92f93bdc88130bac83f763e582262cfb75b64b655f8c5486ce900f64",
+   "os": {
+    "mrtd": "7fe60787222bd394cb516abca2435f22f035ab2cc9c0a4b4b3b148e46297f3d931a237b72f359052c6e657d8c1409173",
+    "rtmr0": "027b610ab0555482f8a3868524093bdf3cdbe2539f81dfeeb886864654cb2fe3422f7fc36d4bab6fa46683aad11d1ba7",
+    "rtmr1": "4ae609807c765916a31d724786ed74bcb97e168a9d937b04936aeef2015c907eba5ac352c6bcd749c246fd62ffb659ec",
+    "rtmr2": "764489f277a8540189761e72b4238ba36d4d647e11bd958d8ab5522af2a4867b0ff63e06b0c4967f1857236244040a5d"
+   },
+   "historical": "compose hash taken from bundles delivered on this release; the compose text is in the red-review-agent history, not archived here"
+  }
+ ]
+}

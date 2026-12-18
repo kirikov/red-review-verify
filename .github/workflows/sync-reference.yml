@@ -1,0 +1,25 @@
+# Copies the published reference from its new address, so an older verifier that reads this site gets the current one.
+name: Sync the reference
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the reference
+        run: |
+          curl --fail --silent --show-error --location --max-time 60 -o new.json https://verify.redtimmy.ai/hashes.json
+          python3 -c "import json; d = json.load(open('new.json')); assert d['schema'] == 'red-review/reference@1' and d['releases']"
+          mv new.json hashes.json
+      - name: Commit a change
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "reference-sync"
+          git config user.email "reference-sync@users.noreply.github.com"
+          git commit -qam "Sync hashes.json from verify.redtimmy.ai"
+          git push -q
