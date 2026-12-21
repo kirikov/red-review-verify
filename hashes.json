@@ -3,6 +3,20 @@
  "note": "Every released Red Review deployment: the dstack app-compose hash (sha256 of the app-compose document whose docker_compose_file is releases/<tag>/docker-compose.market.yml) and the OS measurements of the dstack image it runs on. verify-bundle.py fails a bundle whose quote shows anything else.",
  "releases": [
   {
+   "tag": "v68",
+   "date": "2026-12-21",
+   "compose_hash": "346c93d59360a2f6fb7aa782a7b27652bd74a50eec4554e487a7e3cca4b8969d",
+   "os": {
+    "mrtd": "20038376b145055508e1a8538a864857e8180f989ea8aac4954d432c494872aa48e6946b381fe6bb28d8b9e703ed65d3",
+    "rtmr0": "fb14dc139f33d6fcf474bc8332cac001259fb31cfbcb6b34d4ceeb552a2c4466884a0cbde45ad98a05c5c060c23ad65a",
+    "rtmr1": "786417fa26b5d90d1289025506055e511ff09fd608f4727bb3cf159279a52af23117b6248024d0b186aceabebf6f86ec",
+    "rtmr2": "255b32bf5ea23ac7f1d2b94926a500abb532d6f640d26dd5c07eff7011bac2f271420a433a4c0041cad889009296ffae"
+   },
+   "features": [
+    "out-provenance"
+   ]
+  },
+  {
    "tag": "v67",
    "date": "2026-12-18",
    "compose_hash": "a7e49f73735a8c04efcd66ac7c66ee9f274c3d305d9717e1ef22e39fb1f5d549",
